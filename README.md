@@ -1,8 +1,7 @@
 # AI Panel Studio releases
 
-Installers and the auto-update feed for the **AI Panel Studio** desktop app.
+Older Windows installers of the **AI Panel Studio** desktop app. The last version published here is **0.9.14**.
 
-Download the installer for your system from the [latest release](../../releases/latest).
-An installed Studio checks this repository for new versions and updates itself.
+Newer versions are not published in this repository, and an installed Studio 0.9.14 or older will not update itself from it. To move to a newer version, install it once by hand with the installer the project owner gives you.
 
-This repository holds release files only. The source code lives in a separate, private repository.
+This repository holds release files only, no source code.
